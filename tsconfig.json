@@ -5,5 +5,14 @@
     { "path": "./src/application" },
     { "path": "./src/infrastructure" },
     { "path": "./src/presentation" }
-  ]
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@domain/*": ["src/domain/*"],
+      "@application/*": ["src/application/*"],
+      "@infrastructure/*": ["src/infrastructure/*"],
+      "@presentation/*": ["src/presentation/*"]
+    }
+  }
 }

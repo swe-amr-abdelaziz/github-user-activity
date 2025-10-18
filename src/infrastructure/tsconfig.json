@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "../../dist/infrastructure",
+    "rootDir": "./",
+    "strict": true
+  },
+  "include": ["**/*.ts"],
+  "references": [{ "path": "../application" }]
+}

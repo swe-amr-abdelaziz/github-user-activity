@@ -1,0 +1,30 @@
+{
+  "name": "github-user-activity",
+  "version": "1.0.0",
+  "description": "A CLI tool that fetches and displays GitHub user activity",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest --passWithNoTests",
+    "build": "tsc -b"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swe-amr-abdelaziz/github-user-activity.git"
+  },
+  "keywords": ["github", "cli", "activity", "user", "api", "typescript"],
+  "author": "Amr Abdelaziz",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/swe-amr-abdelaziz/github-user-activity/issues"
+  },
+  "homepage": "https://github.com/swe-amr-abdelaziz/github-user-activity",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "typescript": "^5.9.3"
+  }
+}

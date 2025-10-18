@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "../../dist/domain",
+    "rootDir": "./",
+    "strict": true
+  },
+  "include": ["**/*.ts"],
+  "references": []
+}

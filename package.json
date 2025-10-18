@@ -1,8 +1,9 @@
 {
   "name": "github-user-activity",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A CLI tool that fetches and displays GitHub user activity",
   "main": "index.js",
+  "type": "module",
   "directories": {
     "test": "tests"
   },
